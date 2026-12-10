@@ -57,7 +57,7 @@ public class AdminController(
     {
         var (rmse, count) = await trainer.TrainAsync();
 
-        TempData["Msg"] = $"Model reantrenat pe {count} evaluări. RMSE = {rmse:0.00}";
+        TempData["Msg"] = $"Model reantrenat folosind configurația C1 (100% din setul de antrenare). Număr evaluări utilizate la antrenare: {count}. RMSE = {rmse:0.0000}";
 
         return RedirectToAction(nameof(Index));
     }
